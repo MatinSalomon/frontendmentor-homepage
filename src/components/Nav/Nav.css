@@ -1,0 +1,77 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+  }
+  
+  .menu {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .menu ul {
+    display: flex; 
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .hamburger-icon {
+    display: none; 
+  }
+
+
+@media (max-width: 768px) { 
+    .hamburger-icon {
+        display: block; 
+        z-index: 20;
+        color: black;
+    }
+    .hamburger-icon.open{
+      width: 32px;
+      height: 31px;
+      position: fixed;
+      left: 85%;
+      background-image: url('../../assets/images/icon-menu-close.svg');
+
+    }
+    .hamburger-icon.close{
+      width: 32px;
+      height: 17px;
+      
+      background-image: url('../../assets/images/icon-menu.svg');
+
+    }
+
+
+    /* Transforma el menú en el panel deslizable de móvil */
+    .menu {
+      display: flex;
+      flex-direction: column;
+      margin-left: 20px;
+      position: fixed;
+      top: 0;
+      right: 0;
+      width: 60%; 
+      height: 100%;
+      background: #f4f4f4;
+      padding-top: 120px;
+      box-shadow: -2px 0 5px rgba(0, 0, 0, 0.2);
+      transform: translateX(100%); 
+      transition: transform 0.3s ease-in-out;
+      z-index: 1;
+    }
+    .menu.open {
+      transform: translateX(0);
+  }
+    /* Muestra el menú cuando la clase 'open' está activa */
+
+    /* Hace que los ítems del menú se apilen verticalmente en móvil */
+    .menu ul {
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,17 @@
+.item-nav a{
+    color: hsl(236, 13%, 42%);
+    text-decoration: none;
+}
+.item-nav a:hover {
+    color: hsl(5, 85%, 63%);
+    cursor: pointer;        
+}
+
+@media (max-width: 768px) {
+    .item-nav{
+        margin-left: 40px;
+    }
+    .item-nav a{
+        font-size: 1.4rem;
+    }
+}

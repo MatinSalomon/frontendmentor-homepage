@@ -1,0 +1,17 @@
+.imagen-responsive {
+    width: 100%;  
+    height: auto;
+    display: block; 
+    object-fit: cover; 
+    grid-area: imagen;
+}
+
+
+
+@media (max-width: 768px){
+  .imagen-responsive {
+    width: 100%;  
+    margin: 0% auto;
+}
+
+}
