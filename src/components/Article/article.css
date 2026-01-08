@@ -6,7 +6,7 @@
 
 .article hr{
     border: none;
-    height: 1px;
+    height: 2px;
     background: hsl(236, 13%, 42%);
     margin: 7% 5%;
 }
