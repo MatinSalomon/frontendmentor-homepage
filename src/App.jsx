@@ -1,4 +1,4 @@
-import { Attribution } from './components/attrubution/Attribution'
+import { Attribution } from './components/Attribution/Attribution'
 import { Hero } from './components/Hero/Hero'
 import { Nav } from './components/Nav/Nav'
 import { CardContainer } from './components/CardContainer/CardContainer'
