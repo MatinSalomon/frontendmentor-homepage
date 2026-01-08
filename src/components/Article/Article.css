@@ -41,9 +41,9 @@
 }
 
 
-@media (max-width: 768px) { 
+@media (max-width: 768px) {     
     .article ul li a{
-        font-size: 1.4rem;
+        font-size: 1.2rem;
     }
     .article ul li p{
         color: hsl(236, 13%, 42%);
